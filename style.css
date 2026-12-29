@@ -1,30 +1,22 @@
-body {
-  font-family: Arial, sans-serif;
-  background-color: #f4f6fb;
+input[type="radio"], input[type="checkbox"] {
+  width: auto;
+  margin-right: 5px;
 }
 
-h1 {
-  text-align: center;
-  color: #2b4c9b;
-}
-
-form {
-  max-width: 350px;
-  margin: auto;
-  padding: 20px;
-  background-color: white;
-  border-radius: 10px;
-}
-
-input, select, button {
+textarea {
   width: 100%;
-  padding: 8px;
-  margin-top: 5px;
+  padding: 10px 15px;
   box-sizing: border-box;
+  font-family: inherit;
+  border-radius: 15px;
+  border: 2px solid #ffc2b4;
+}
+
+h2 {
+  color: #ff6a88;
+  font-size: 20px;
 }
 
 button {
-  background-color: #2b4c9b;
-  color: white;
-  border: none;
+  margin-top: 10px;
 }
